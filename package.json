@@ -1,0 +1,9 @@
+{
+  "name": "token-launch-radar",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node main.ts --input /input/snapshot.json --output out",
+    "check": "node --check main.ts && node --check dashboard/app.js"
+  }
+}
