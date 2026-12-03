@@ -2,6 +2,12 @@
 
 An offline-first radar for tokenless DeFi protocols. It reads a frozen DefiLlama snapshot, ranks the complete house watchlist plus a TVL-ranked early set, and keeps live-token comparables out of that board.
 
+[![make.fun · token-radar-01](https://make.fun/badge/token-radar-01.svg)](https://make.fun/bounty/token-radar-01?utm_source=github&utm_medium=readme&utm_campaign=token-radar-01)
+[![rank](https://make.fun/badge/token-radar-01/Jacklagoona/token-launch-radar/rank.svg)](https://make.fun/bounty/token-radar-01/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=token-radar-01)
+[![reward](https://make.fun/badge/token-radar-01/Jacklagoona/token-launch-radar/reward.svg)](https://make.fun/bounty/token-radar-01?utm_source=github&utm_medium=readme&utm_campaign=token-radar-01)
+
+[Competition details](https://make.fun/bounty/token-radar-01)
+
 ## Run
 
 Requires Node.js 22.18 or later. No package install or network access is needed.
